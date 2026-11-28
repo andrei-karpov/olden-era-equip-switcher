@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-**Olden Era Equip Switcher** добавляет два набора экипировки героя в **Heroes of Might and Magic: Olden Era**. Выбирай артефакты для каждого набора под свои задачи и переключайся между ними кнопками **I** и **II** в окне героя.
+**Olden Era Equip Switcher** добавляет два набора экипировки героя в **Heroes of Might and Magic: Olden Era**. Переключайся между ними кнопками **I** и **II** в окне героя.
 
 ![Два набора артефактов I и II в окне героя Olden Era](docs/images/hero-artifact-loadouts.png)
 
@@ -17,7 +17,7 @@
 
 Надевай артефакты как обычно. Выбранный набор запоминает экипировку. Один артефакт можно включить в оба набора; все предметы остаются доступны в инвентаре героя.
 
-![Два набора экипировки на выбор игрока и переключение кнопками I и II](docs/images/loadout-switching.svg)
+![Два набора экипировки и переключение кнопками I и II](docs/images/loadout-switching.svg)
 
 ## Установка
 
@@ -51,6 +51,6 @@
 
 ## English overview
 
-Olden Era Equip Switcher is a **Heroes of Might and Magic: Olden Era mod** for switching between two hero equipment sets. Build each set however you like and switch between them as needed. Equip artifacts while **I** or **II** is selected; that set remembers what your hero wears. The same artifact can belong to both sets.
+Olden Era Equip Switcher is a **Heroes of Might and Magic: Olden Era mod** for switching between two hero equipment sets. Equip artifacts while **I** or **II** is selected; that set remembers what your hero wears. The same artifact can belong to both sets.
 
 Windows x64, local single-player, BepInEx 6 Unity IL2CPP BE 793. Loadouts last for the current session. [Installation and usage in English](README.en.md).

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
   <title id="title">Два набора артефактов героя Olden Era</title>
-  <desc id="desc">Выберите I или II и соберите соответствующий набор экипировки. Состав и назначение каждого набора выбирает игрок. Надетые предметы запоминает выбранный набор. Одни и те же артефакты доступны обоим наборам.</desc>
+  <desc id="desc">Выберите I или II и соберите соответствующий набор экипировки. Надетые предметы запоминает выбранный набор. Одни и те же артефакты доступны обоим наборам.</desc>
   <defs>
     <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#192d47"/><stop offset="1" stop-color="#0c1727"/></linearGradient>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d9b76b"/></marker>

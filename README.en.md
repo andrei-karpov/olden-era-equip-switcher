@@ -2,7 +2,7 @@
 
 [Русский](README.md)
 
-**Olden Era Equip Switcher** adds two hero artifact loadouts to **Heroes of Might and Magic: Olden Era**. Build each set for any purpose and switch between them with **I** and **II** in the hero window.
+**Olden Era Equip Switcher** adds two hero artifact loadouts to **Heroes of Might and Magic: Olden Era**. Switch between them with **I** and **II** in the hero window.
 
 ![Olden Era hero equipment window with artifact loadout buttons I and II](docs/images/hero-artifact-loadouts.png)
 
