@@ -2,7 +2,7 @@
 
 [Русский](README.md)
 
-**Olden Era Equip Switcher** is a **Heroes of Might and Magic: Olden Era mod** that adds two hero artifact loadouts. Prepare equipment for combat and for start-of-day or end-of-day effects, then switch with **I** and **II** in the hero window.
+**Olden Era Equip Switcher** adds two hero artifact loadouts to **Heroes of Might and Magic: Olden Era**. Build each set for any purpose and switch between them with **I** and **II** in the hero window.
 
 ![Olden Era hero equipment window with artifact loadout buttons I and II](docs/images/hero-artifact-loadouts.png)
 
@@ -11,13 +11,11 @@
 ## Switch hero equipment
 
 1. Open the hero window and select **I** above the equipment slots.
-2. Equip the artifacts you want for combat.
-3. Select **II** and equip your start-of-day or end-of-day artifacts.
+2. Equip the artifacts you want in the first set.
+3. Select **II** and put together the second set.
 4. Click **I** or **II** to equip that loadout.
 
 Equip artifacts as usual. The selected loadout remembers your equipment. An artifact can belong to both loadouts, and all items remain available in the hero's inventory.
-
-For example, select **II** before ending your turn. When the next day starts, click **I** to return to your combat equipment. You choose when to switch and when to end the day.
 
 ## Install
 

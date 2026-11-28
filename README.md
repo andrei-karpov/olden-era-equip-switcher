@@ -2,7 +2,7 @@
 
 [English](README.en.md)
 
-**Olden Era Equip Switcher** добавляет два набора артефактов героя в **Heroes of Might and Magic: Olden Era**. Подготовь экипировку для боя и для начала или конца дня, затем переключай её кнопками **I** и **II** в окне героя.
+**Olden Era Equip Switcher** добавляет два набора экипировки героя в **Heroes of Might and Magic: Olden Era**. Выбирай артефакты для каждого набора под свои задачи и переключайся между ними кнопками **I** и **II** в окне героя.
 
 ![Два набора артефактов I и II в окне героя Olden Era](docs/images/hero-artifact-loadouts.png)
 
@@ -11,15 +11,13 @@
 ## Как переключать артефакты
 
 1. Открой окно героя и выбери **I** над ячейками экипировки.
-2. Надень артефакты, с которыми хочешь сражаться.
-3. Выбери **II** и надень артефакты для начала или конца дня.
+2. Надень артефакты для первого набора.
+3. Выбери **II** и собери второй набор.
 4. Нажимай **I** или **II**, чтобы надеть нужный набор.
 
 Надевай артефакты как обычно. Выбранный набор запоминает экипировку. Один артефакт можно включить в оба набора; все предметы остаются доступны в инвентаре героя.
 
-![Переключение между боевой экипировкой и артефактами на смену дня](docs/images/loadout-switching.svg)
-
-Например, перед завершением хода выбери **II**. Когда начнётся новый день, нажми **I**, чтобы вернуть боевую экипировку. День завершаешь и набор переключаешь сам.
+![Два набора экипировки на выбор игрока и переключение кнопками I и II](docs/images/loadout-switching.svg)
 
 ## Установка
 
@@ -53,6 +51,6 @@
 
 ## English overview
 
-Olden Era Equip Switcher is a **Heroes of Might and Magic: Olden Era mod** for switching between two hero equipment sets. Equip artifacts while **I** or **II** is selected; that set remembers what your hero wears. The same artifact can belong to both sets. Use one for combat and the other for start-of-day or end-of-day artifact effects.
+Olden Era Equip Switcher is a **Heroes of Might and Magic: Olden Era mod** for switching between two hero equipment sets. Build each set however you like and switch between them as needed. Equip artifacts while **I** or **II** is selected; that set remembers what your hero wears. The same artifact can belong to both sets.
 
 Windows x64, local single-player, BepInEx 6 Unity IL2CPP BE 793. Loadouts last for the current session. [Installation and usage in English](README.en.md).

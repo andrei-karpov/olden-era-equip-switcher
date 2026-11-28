@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
   <title id="title">Два набора артефактов героя Olden Era</title>
-  <desc id="desc">Выберите I для боевой экипировки или II для артефактов на смену дня. Надетые предметы запоминает выбранный набор. Одни и те же артефакты доступны обоим наборам.</desc>
+  <desc id="desc">Выберите I или II и соберите соответствующий набор экипировки. Состав и назначение каждого набора выбирает игрок. Надетые предметы запоминает выбранный набор. Одни и те же артефакты доступны обоим наборам.</desc>
   <defs>
     <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#192d47"/><stop offset="1" stop-color="#0c1727"/></linearGradient>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d9b76b"/></marker>
@@ -15,12 +15,12 @@
       <rect x="760" y="112" width="65" height="57" rx="9" fill="#314d66"/>
     </g>
     <g fill="#f2d38f" font-family="Georgia,serif" font-size="36"><text x="142" y="153">I</text><text x="792" y="153">II</text></g>
-    <text x="306" y="148" font-size="24">Для боя</text>
-    <text x="952" y="148" font-size="24">На смену дня</text>
-    <text x="275" y="209" font-size="21">Оружие, броня и другие</text>
-    <text x="275" y="239" font-size="21">боевые артефакты</text>
-    <text x="925" y="209" font-size="21">Артефакты с эффектом</text>
-    <text x="925" y="239" font-size="21">в начале или конце дня</text>
+    <text x="306" y="148" font-size="24">Первый набор</text>
+    <text x="952" y="148" font-size="24">Второй набор</text>
+    <text x="275" y="209" font-size="21">Выбери I и надень</text>
+    <text x="275" y="239" font-size="21">нужные артефакты</text>
+    <text x="925" y="209" font-size="21">Выбери II и надень</text>
+    <text x="925" y="239" font-size="21">нужные артефакты</text>
     <path d="M515 165H685" stroke="#d9b76b" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
     <text x="600" y="204" font-size="18" fill="#d8bf88">I / II</text>
     <rect x="203" y="315" width="794" height="109" rx="14" fill="#14243a" stroke="#59708b"/>
