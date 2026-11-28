@@ -1,0 +1,395 @@
+{
+  "Format": 1,
+  "Baseline": {
+    "NativeSha256": "caadfd5a5b07afdde2c60b17082cbb3d29a11d84a2137932043335807c733ab6",
+    "MetadataSha256": "5f7bf8b11b69e4185b3ff392b67aa5ef7a781d2189b164463d50c7c4b2635f81"
+  },
+  "LoaderSha256": "bd556379b6ad83f5fdc57b768776c1138bad45eef491d18f832806d5f1ffecae",
+  "Sources": {
+    "HeroLoadoutUi.cs": "0041c2e4a6375d317df64fec6247191d48f6d42d1e3876981c4762b6c24a42a9",
+    "LoadoutPlan.cs": "dc47abf9947bb93c0ea11940d7fd5235ee28af28612d08b919cd7bf97b0a79c3",
+    "Plugin.cs": "625d2a6b5fcf36f9c08ffef2ca7819b605e180e97a647fccfccbea31a2e2d3fb",
+    "PresetState.cs": "4e37a143cb28391bd84a96ab488425ff1a4f69ed3f18aebaa4b3bd7f47bdcf56",
+    "UiPlacement.cs": "c0393e331956f43e6ab551a74116df5c547eed1f2ed77d6b855655861a3be0bb"
+  },
+  "References": {
+    "Microsoft.CSharp.dll": "bac316a2497b2e3f08c90402a7e1cf1d77ba82e74f35ad9216127bc3b85af72b",
+    "Microsoft.VisualBasic.Core.dll": "b7bf02cf049bf2e1640e83a72d8627bdf22287a4aeb93799be7431534720c0a3",
+    "Microsoft.VisualBasic.dll": "6734b47dcdf40dde4a9d4813b130a1b409940f063b1d4ef05fc3d242822f7657",
+    "Microsoft.Win32.Primitives.dll": "c8885586362d709f008f5fb4979c19276e42677bfb24124a53d56ee4d9fae3e3",
+    "Microsoft.Win32.Registry.dll": "b2bef1af3234f3126eb0c6a44d4ffce11ab464afb1ee8eed1fc8a8d2ca58c10b",
+    "mscorlib.dll": "67d852ca240c46e38e6b373cba12b3c8b1b64f9a714aaced2d13ca36586707e0",
+    "netstandard.dll": "63a3ad84ddc04ad3c9a9b6857fbe4e804249b971056e99d30787b840223c8162",
+    "System.AppContext.dll": "10efe5044573c682f10dd878edc428f4bce4d7345bf770cb8e3898230455471c",
+    "System.Buffers.dll": "3c81578d29e9e5601cf9a951ec251436f95c480504ba213f9e6d6958026af44e",
+    "System.Collections.Concurrent.dll": "7ab18a0f7946870768f9ca5ecdb04e2225a3688f9ba33972cee039cb8779c76c",
+    "System.Collections.dll": "f0c82756e434b570134c1b906cddc0a287cbff51d51b24bee78f14165ee3283f",
+    "System.Collections.Immutable.dll": "57b78d85eaa6f8133c4eed7395e149d49fe393d6514fbf592ca658a7a72ca59a",
+    "System.Collections.NonGeneric.dll": "3f11c8adbe6c2aafc59b67752d9401a53142d3f7f7a29b93564f1375ce95a869",
+    "System.Collections.Specialized.dll": "69cbcea5709ca0e27af2a1413b5ddc094af248c1b9e69b5fbb805d5fc60a60bb",
+    "System.ComponentModel.Annotations.dll": "112f9521346265e35133b6366bacf8f379adfce2432076096af3c10bd5705b58",
+    "System.ComponentModel.DataAnnotations.dll": "e2b4b8fb4f88d85bd1b2769b7f95baa2045eed21cdeba1b50fc5cf0a32b3719a",
+    "System.ComponentModel.dll": "de6c272199793b0cdde383d8633f97795a639d03d48fe5520f7e5265ba7b125b",
+    "System.ComponentModel.EventBasedAsync.dll": "f48b371a028b65198cdc96b62cba63c0bf3c93a51605f083560138af4720ac8e",
+    "System.ComponentModel.Primitives.dll": "e1785af6b24eb81a57fdaf83dd49fed939569252a4a99f7422dd3a40b3ea7dcb",
+    "System.ComponentModel.TypeConverter.dll": "f3c714082bd9ae305d5c841e6885fb883847bccb7cde24b63226e79a15bc9a74",
+    "System.Configuration.dll": "e0525b02a9473754c92107c327dcd762c6952168a1b23e80ddd28289093e66c2",
+    "System.Console.dll": "45c4fb3be9b995884d8bbffbcfe98c91ef738e721c9024256b933b7e34723f52",
+    "System.Core.dll": "0609eb4733e0cc51c567f8173529029c9b34dcc13193d1a0ae5d029c95f33d2a",
+    "System.Data.Common.dll": "d55619c3c298101d5a2fe6fbfa0a7cb57542bb843aedce445ababdb651a1c3eb",
+    "System.Data.DataSetExtensions.dll": "2f9c35178550f1d0ae15769322aa22fe0f0d368686d65b4041313645e68d37b4",
+    "System.Data.dll": "d3366f31af9db48e1f22a646ad6487ebc922a9b3affa0332bce14ad8323b0220",
+    "System.Diagnostics.Contracts.dll": "c1911a35c0f7c357be3b78c851a4c4cf0b86a147ffaf77df126095614e202e8d",
+    "System.Diagnostics.Debug.dll": "a9e6e9c99830458e4eca4ede22a88fceb0753a117892b53302a7dda52b70297b",
+    "System.Diagnostics.DiagnosticSource.dll": "c77a09c0339c5c5110ac2d5e30c87e5fdb318f5ca6f44a355e8bc452fdecd7e5",
+    "System.Diagnostics.FileVersionInfo.dll": "b348dbbf019cc1ad30c969db8479f53e7ece95df40beae8cd855dbac45f389a7",
+    "System.Diagnostics.Process.dll": "230f67ec58763fc439ae592265d131a30ce6edd34adf12e4870c90997f465b5c",
+    "System.Diagnostics.StackTrace.dll": "0fcf04241c9fcb0f90fc224aa054a3edbe72e1b6f43ebbc6223775fb704e0e94",
+    "System.Diagnostics.TextWriterTraceListener.dll": "a00a6cb950976adf582ff6377221f624be331aa41218591dcc2c139aa57f91cb",
+    "System.Diagnostics.Tools.dll": "a556f9c666a8d07443a14f186064300ff1bfa349150574e25ee4a450b54cbe6d",
+    "System.Diagnostics.TraceSource.dll": "6e3ff8de22ad302010cbd5d8d4ff719ad31be423b91ff9d09d46075e2a48e3e1",
+    "System.Diagnostics.Tracing.dll": "d4ed46ea4a8d0c2351c7dbe52f89af9e5e595cdca95e5131a168122a1a2b8f8e",
+    "System.dll": "3c2db2163f67b39d334539be7b632654195168b55aa5692599793c760f655929",
+    "System.Drawing.dll": "517676e10df572217383ba5d681afa5f18731857c6b4a313b328dae5feecfa1f",
+    "System.Drawing.Primitives.dll": "ac1318598b566a62cf3ba6da3d2bc54482a5c87cd903312ad5f6890686f027c8",
+    "System.Dynamic.Runtime.dll": "e8c0011e2a8f832acf86fa001b31424082d4e64ca31817493f726e5657854243",
+    "System.Formats.Asn1.dll": "a6c1ee6cea5b9b452d683215cd43f5327f409e143d5f717bd949f1496ef866b0",
+    "System.Globalization.Calendars.dll": "2fcb66145f5ca60d5b09d6b7c9b6056323540c5cbf8992cbad1f4fc7845e9e9c",
+    "System.Globalization.dll": "7b386a9c0bfce5e003f209fdbde06a82d2410b60943c869516de3279635b79df",
+    "System.Globalization.Extensions.dll": "42549e59d18856e941e50704f4526cb15de3cc0220d032025497b6168fe28700",
+    "System.IO.Compression.Brotli.dll": "eadbc9f44942be04f6e7925d137b215941a4872cf37ee0c54b7fb64ebd3ba738",
+    "System.IO.Compression.dll": "d5517619bdf042a19a7be73c0cb777ce9a4ad2f808d1d8c72ecfac56b1c62d35",
+    "System.IO.Compression.FileSystem.dll": "702aedbfb4fb2643afc48209dc27ac00d23675a5bf24163462ea2d3551715884",
+    "System.IO.Compression.ZipFile.dll": "3bc21aeee8da664443ecb0fcf98f39624f27b73294a9aa264482d2c59823f179",
+    "System.IO.dll": "4d268901e911be31d0ff70d21204fe2c57a6179a209d6af5a8d8befb40bdf2b6",
+    "System.IO.FileSystem.AccessControl.dll": "8b3bc46f0d1280617df9c09e307b5e98530759c53efcd9577e9115ae6961e051",
+    "System.IO.FileSystem.dll": "cccba3441d5a736f6feb465115c3c7167676861442230eba8987fd2bb029c2bb",
+    "System.IO.FileSystem.DriveInfo.dll": "2329bd4fd2519cba616652b7b054836fbde5eda9b0c964c16cb42a7f809357f5",
+    "System.IO.FileSystem.Primitives.dll": "0e678a9a4d4057698d8caf4db4dcf214c750e512ca9fc63ac2ca08f434836b9c",
+    "System.IO.FileSystem.Watcher.dll": "1d576c5c2fc48acf6158dc53576d9714a47fdbcbcd06b550a103d987cafde19e",
+    "System.IO.IsolatedStorage.dll": "5b776b9687db3d041445e64b7c423087598b4fa924f887e0b0c0057572651c0d",
+    "System.IO.MemoryMappedFiles.dll": "4127bf020fe404c257bca86636c56cf2e4857827d72325e5bfd9adce819a77c9",
+    "System.IO.Pipes.AccessControl.dll": "858db037aca3ceb68ddbb4a5a0a116c63bc5394668289d1b143429158d34cef0",
+    "System.IO.Pipes.dll": "d9ac1cdf0ed281f15552c8adb10bb075273529266601d3d54e96bb15d46d42f2",
+    "System.IO.UnmanagedMemoryStream.dll": "33e1f75469acf864bf8c101d912e7327f1e8e9984934aeda835d7772fb0d2621",
+    "System.Linq.dll": "d10d435f2c05babb057a367deb9505e8c797d1cb8dde5e72473a344d98eaa044",
+    "System.Linq.Expressions.dll": "f6d11025c4eb588701e2d234de96c156dba29bb7aadd3ca275b2dcc7f996ec2d",
+    "System.Linq.Parallel.dll": "06f1c9fd098cb562ab6e542b3097690e051a0cb20cfe66861008ab181e6d05cd",
+    "System.Linq.Queryable.dll": "ac77d32269be2e6f4aad3d03ae2ed48b19150ad52d527aa912e9c19d3a7b8f08",
+    "System.Memory.dll": "55310c5cff2ee57172d04e73bbc82917a86cb34d4464b6991316139076ff648f",
+    "System.Net.dll": "3bf53c7a78807c6b930c7aeb8a6a924fa90c757c3243752ac8a075f77501dfd9",
+    "System.Net.Http.dll": "323476cd63e738283689849b0b16138205b4131d0bfbabe2ef61d08e9e41394d",
+    "System.Net.Http.Json.dll": "9fe2e178dbcd11938a11287805df17201bde52eab822bcee2e40f5cd6aed2b24",
+    "System.Net.HttpListener.dll": "3d5a379c1ccdd2c85575149b4ebdd5b9c780181f1a9b2a9068ae47e1d1a037ed",
+    "System.Net.Mail.dll": "ea26b1f98f475e377cf558806806a3468c31a739cd4ea22f9b82d6efa6b58dd4",
+    "System.Net.NameResolution.dll": "dc0d842d1f84b0c06af3208dd2be225574ef954ed8bb6a68a0717049885651f2",
+    "System.Net.NetworkInformation.dll": "be2285b8edd61b2e3bcfed8da7f6c58cf79a96b033f8f0cd66efcf40a10c0a11",
+    "System.Net.Ping.dll": "12940ad58fe9d59ffd6afd377b7b9872aeb8bd25514b9bed41add9f799ef9cc5",
+    "System.Net.Primitives.dll": "974623218b634f9a25515561e56e5282ed9d4f5fe3f30e26ce7712baee6ce120",
+    "System.Net.Requests.dll": "e3a3b8d3f652e45c97031694179100b63664e54860e585f61310c65dbb6cd9ee",
+    "System.Net.Security.dll": "224aa072fc7947920c4b8bd478ba1f93cbe7dc7efc34f881e2ac544793c29d90",
+    "System.Net.ServicePoint.dll": "ec516c2ee020b55f9e00ed2951bbaa09613a2915782849c31cc295d2b9001942",
+    "System.Net.Sockets.dll": "f78094d07a9f203a1c89d0fb1aa750d3c5970bb045b76983e791b6cf2606533e",
+    "System.Net.WebClient.dll": "4414909bd3a77743f80418438e31443f1b55b4844d07cea9ad8d61fa449d36ca",
+    "System.Net.WebHeaderCollection.dll": "2e90158035efdce84569669f5cf826ae8d92568330ec5ef157c9b54aa7671aad",
+    "System.Net.WebProxy.dll": "2fc0aef251fc19a83b97feda46341ae5d8672a59a1d4d28cc31b914156abcb0d",
+    "System.Net.WebSockets.Client.dll": "525835316a36b328d5330d387166ed9d240d8044c115af767c961cd41583b172",
+    "System.Net.WebSockets.dll": "ec6f8668b6620de2976e83a3b170bc0bdd443775d98f36b72fd3036682797793",
+    "System.Numerics.dll": "d98008f700a7a879d01c7478c68f94a6131e73a2df8cb54170d44ec2a811abad",
+    "System.Numerics.Vectors.dll": "235b9934dec12751b7f5b72dc7c08115e6f890a9743e842425e878abb71fc536",
+    "System.ObjectModel.dll": "7afe0c47850a767b1435c54f8e62fe310808d62e7ff40ba7679a8083c448845c",
+    "System.Reflection.DispatchProxy.dll": "14f9b5ba7873a197ff26be5cc956f7258cb67b93f29ce629f5e9a664489da283",
+    "System.Reflection.dll": "1d7e0c8eb47d25b3f89fa47cfe586427ab901f7c16e5400ac7c0bc94660b023a",
+    "System.Reflection.Emit.dll": "69c7f7b828a5391627f21304f234947b3e4128999f72ae2e1f5fad29f51079fc",
+    "System.Reflection.Emit.ILGeneration.dll": "5c74e7f5953580bd9bdd996b58ae6bf44277d37e99c15df3cb2d7ceaf8af5c70",
+    "System.Reflection.Emit.Lightweight.dll": "23aae236853c01c4bec96a15c2634de0c95e9597ed8eeb07e7e241c7506a284d",
+    "System.Reflection.Extensions.dll": "618dd238bc9fa702aa4f02c2ba4f77c18cc4493ef29ed2396c3e29db8add6c0e",
+    "System.Reflection.Metadata.dll": "01d1260cf64729406da1c5199d42982b2d03f07e1b9155becb44330c71e76ce7",
+    "System.Reflection.Primitives.dll": "c2cbbb45d6354031885468c99f984c88b4989832c3751e4fe7ecafa7ea68c124",
+    "System.Reflection.TypeExtensions.dll": "13ef2617f006b2824b1d6a7dc27d96df58fc8cd03e07d7289ffe78ff7669377a",
+    "System.Resources.Reader.dll": "cc72e4f54120c9b5996b4c80034eafb588056ead361cc0707b57d859b9d1ef2d",
+    "System.Resources.ResourceManager.dll": "87596d841904f3817349d32fbbbbfb40ca2a3c7d485e0b82eed399be9bc5ad79",
+    "System.Resources.Writer.dll": "8e7ed8eb0bc09eeb2b72a6e9ac3e19c13f6c736ea8e73683dc2b34d7a0e10891",
+    "System.Runtime.CompilerServices.Unsafe.dll": "2c8fcfccb758afff854818ab16a5105bceafb808a76a888738c6d06c5fbc9c32",
+    "System.Runtime.CompilerServices.VisualC.dll": "dd6b23a52eff2a5dcb7e06f4c38ffca17f1bd7c3658139d3750051dc28be94c4",
+    "System.Runtime.dll": "079bbd7742234ed7eea306b25b9805b79480ebeefa5aa7224a356a6a11550434",
+    "System.Runtime.Extensions.dll": "e39b853e4d5c02cbfe460d79cc828a9f8c3c0710b9cf909b128fc4cba7c54143",
+    "System.Runtime.Handles.dll": "3a113df09f1b25951052cc54d1993fca25ac84044ff2a3ec2aedcacd1b83336e",
+    "System.Runtime.InteropServices.dll": "ae314d86650aea4f5110f34ce6638130ff9339066add23f8582ffca58faa1033",
+    "System.Runtime.InteropServices.RuntimeInformation.dll": "076b7301c9f0b51be3d28d2cbcd80cadfcbfae1a45bddaf11c8e58abd3aabadb",
+    "System.Runtime.Intrinsics.dll": "94346785bec72e46866ae317be3f062a6a81acb40a03000a3911944a2863b517",
+    "System.Runtime.Loader.dll": "cefec337d67df7cebdcce4c814e1631210373b32772415349322b3e032f700b3",
+    "System.Runtime.Numerics.dll": "960e6c103a6b0c8233c619f0bb35bc0b5fcfc92012bca8674e8146d2080b7e13",
+    "System.Runtime.Serialization.dll": "08d9fa4b727b450c9d2724a83d28353fe1c5f48ffd73a26a3e77058ea09ca90c",
+    "System.Runtime.Serialization.Formatters.dll": "18323354a81e40fe7f37c2e8d11cf65514cf05f6342b198c8d58def6be9ca78c",
+    "System.Runtime.Serialization.Json.dll": "bba31b308e1042731742c3f55bb8871e7086ae3b2b5f4655ee28da473cfc2820",
+    "System.Runtime.Serialization.Primitives.dll": "c5f197944cce1648774785dd2083151318325771ee5b76b0cda0d3d6a5c6ebfc",
+    "System.Runtime.Serialization.Xml.dll": "d212c29e94c981b717d26c44b6bd2c7d441139b8e068f33622134617f5d46b34",
+    "System.Security.AccessControl.dll": "8f80bb6ad615bb6f27b9c7c0addf57dcfe14e98bfb4250bd7d7e1cab0e265271",
+    "System.Security.Claims.dll": "9576c6a3842fc4eb84da893b5f0d0c1d6374e923c161e0451feed3c2c7e4a420",
+    "System.Security.Cryptography.Algorithms.dll": "98fc25c0b34bffe7680f2fbeac7914463f7c1d60d7cbe338d8773b92271c0a86",
+    "System.Security.Cryptography.Cng.dll": "747cc40109c26a2b35a9e73b6a91d3e826bb9df1d1279b86b91d6cb63fa8d2a0",
+    "System.Security.Cryptography.Csp.dll": "dc98877dae8fba37f9c6ad359f898c9ec9c4bc82726ac4e833a8425f969b934c",
+    "System.Security.Cryptography.Encoding.dll": "cb046e7f33870ae122d4ad5893320821be42c12a9060034e4cc737f8769861eb",
+    "System.Security.Cryptography.OpenSsl.dll": "33370569d36ab4c1c7478df5811ecf7b8297df207aa79bacfdf4c095a0a2ae6e",
+    "System.Security.Cryptography.Primitives.dll": "51c992954587e284ed11cc4ca64e9e0401a90201fc2c9259e8cee60135141740",
+    "System.Security.Cryptography.X509Certificates.dll": "4e600ad314688aa26a6c66fe00ce8f2d9905a06a80be79d9751941cbdff8fcb4",
+    "System.Security.dll": "ea07049f583230ba54fda2bab4cc95e19435c048cb02b8227f7abeab21270d57",
+    "System.Security.Principal.dll": "a4e04ed5f8a58397ea610418d038d7db802634e808492b7bd1fec71054d9d66c",
+    "System.Security.Principal.Windows.dll": "f39a51eb3828efcc05888a74c9ebfbc1392944c1517ede08bd344169086597c2",
+    "System.Security.SecureString.dll": "8bfb3e391689b05267d12e616fdd66af3ed28db3b110ae355d8ba0fe1845904d",
+    "System.ServiceModel.Web.dll": "9031f1ecf21a66ee7f896157f9858314921012843b78ed4decb4930dcea85941",
+    "System.ServiceProcess.dll": "12ad2560a3a36b2965232fc78f100eaa77df553a271543de96915d5dd0ba8722",
+    "System.Text.Encoding.CodePages.dll": "765c1d4d5d2e6c9a06a39d3c10bce108b7177d83a20c67e549485a1112e1468e",
+    "System.Text.Encoding.dll": "665f4a95cd5ba2e5986d5e52167ef9f6506e9ad6b55c4d391b6503681c243c58",
+    "System.Text.Encoding.Extensions.dll": "18cbc8f4b3a656113d9badc63196a1d8c52feed35df587050bc1711583c37f39",
+    "System.Text.Encodings.Web.dll": "24cd01350c4fa8cad9b328e3a3e7a1cfcac92683fb97760d0b74e9f226602856",
+    "System.Text.Json.dll": "add88edf5ee5af651b2a199145dc779e6dd340fdaf1ddc9e7531cf2196a8b7f2",
+    "System.Text.RegularExpressions.dll": "d705e8130111d1356c20c5289453221ced2fc10be448ea4cd40d52cfae55e525",
+    "System.Threading.Channels.dll": "9c4b3ad8a10ea49f13c8c514397b8d66596a4cbe4f2d0d793dfe0ef949019cab",
+    "System.Threading.dll": "d3781aaf528be8858a0e9e714dda6b5b99cad50fc22f78f85cf328b56b1550da",
+    "System.Threading.Overlapped.dll": "91803ea66677cdc5c26d352f2f6a8691ce561cac028332aadb45a1b9adc907a1",
+    "System.Threading.Tasks.Dataflow.dll": "e9b37fad171ab4abfa1488e02f5ad29338e0c54e66a4f6e95eaf79275af3572d",
+    "System.Threading.Tasks.dll": "37f23e6d1fe2bdfa69b4b9aaefd2f286696f2041909c510c936ed83ac4ef36b7",
+    "System.Threading.Tasks.Extensions.dll": "91bd0f36ecb6181d4001077b13a6ae53d1e25087a767997180223744d29a3318",
+    "System.Threading.Tasks.Parallel.dll": "4b59246d7a53b4344df175e1fa358d8a8a631b592154455e05db3bdd4eb0682d",
+    "System.Threading.Thread.dll": "1092fc702a79848943b882a6fdd9d5d93feb9ca4e4fc983b569ac9faa1081543",
+    "System.Threading.ThreadPool.dll": "778fbdcd2fa5f590ee14382713be7f55c73ab36e56e0dfdb639856fe04290419",
+    "System.Threading.Timer.dll": "7a0a1fb6f63305d1f7efaf75716741a3a6e1d4d8f50f78a39f5076238492d47c",
+    "System.Transactions.dll": "470d9304a9aac3136035d1d90469dadfcc3850085193ffe7986ad78a8a99ff44",
+    "System.Transactions.Local.dll": "11c5c85f8ec55e204ec4e3892cb909686da71d5833f5fe30dd74fce825ac4f70",
+    "System.ValueTuple.dll": "3e31c6cd34bcf65c2f6c2e67b8c2e3a4877a140cd830c4d8ee239bd14ef83e14",
+    "System.Web.dll": "563938cc999b07b6ce0961dc1a4fcdf8ffda7be2d7fbd864edee305f47807505",
+    "System.Web.HttpUtility.dll": "8faaee53357f59b21336211e7ab83947081428122f1cf09bbd5744c23ee64d8b",
+    "System.Windows.dll": "a3cb63a7eaa113f8834cba45ee03695748f0537286c117e60537e9a97a533556",
+    "System.Xml.dll": "31fad39f5c080d36204eca87ddb889e72113194b35fd974d98aefbf012a1acc5",
+    "System.Xml.Linq.dll": "a731a9c18917f573c0ee6655c5bdf7914cd69e8edbf136e5f71b94d3630a94c8",
+    "System.Xml.ReaderWriter.dll": "c61d9e235e1669fa76c6e5c16c2db32ea8786f3e5938ece326d16de80bc2c8bc",
+    "System.Xml.Serialization.dll": "903f9a27df5124b9e18852fef36891e47854362fac4617805673e09541061f43",
+    "System.Xml.XDocument.dll": "91c58cfce5c7f58333fb6eafbf472d8ee049ea1f48cbc24887d8d4fb76822c99",
+    "System.Xml.XmlDocument.dll": "0387575035c95a68fbee9ce2263d3e244d252f1273dec4c44ef2eb1dfea68fc9",
+    "System.Xml.XmlSerializer.dll": "fe2e4a63a3e701b28aff89362975f6b866b8a1ab04e04669e89b844527e820c6",
+    "System.Xml.XPath.dll": "6893a048e06c3edd9f01f091ad46cff3a1ac81c42d7602f752be92560848015d",
+    "System.Xml.XPath.XDocument.dll": "1130ae78d7223d3f306e8bae55b7b3603ddd78156b7fb3e68d82ad127704ee62",
+    "WindowsBase.dll": "2da8ccd3d3df04dce2a7338c07964d22b55355cd19c89aec5d2a74297fd5ce45"
+  },
+  "Types": [
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.EPlay",
+      "Shape": "System.Enum\nenum=True\nvalue=True\n\n\nLocal=0;Net=1;Replay=2;Unknown=3",
+      "RequiredMethods": []
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.Data.Data",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\nobjects:Hex.Session.Data.DataObjects:False:get=True:set=True;markers:Hex.Session.Data.DataMarkers:False:get=True:set=True;sides:Hex.Session.Data.DataSides:False:get=True:set=True;heroes:Hex.Session.Data.DataHeroes:False:get=True:set=True;squads:Hex.Session.Data.DataSquads:False:get=True:set=True;areas:Hex.Session.Data.DataAreas:False:get=True:set=True;items:Hex.Session.Data.DataItems:False:get=True:set=True;buffs:Hex.Session.Data.Buffs:False:get=True:set=True;weeks:Hex.Session.Data.Weeks:False:get=True:set=True;weather:Hex.Session.Data.DataWeather:False:get=True:set=True;turnMode:Hex.Session.Data.DataTurnMode:False:get=True:set=True;winConditionsData:Hex.Session.Data.WinConditionsData:False:get=True:set=True;mapBonuses:Hex.Session.Data.MapBonuses:False:get=True:set=True;randomItemsPool:Hex.Session.Data.RandomItemsPool:False:get=True:set=True;randomMagicsPool:Hex.Session.Data.RandomMagicsPool:False:get=True:set=True;randomSkillsPool:Hex.Session.Data.RandomSkillsPool:False:get=True:set=True;campaignCounters:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray\u00601\u003CHex.StoryHub.DB.Config.Counter\u003E:False:get=True:set=True;daysInGameCount:System.Int32:False:get=True:set=True;day:System.Int32:False:get=True:set=True;week:System.Int32:False:get=True:set=True;month:System.Int32:False:get=True:set=True;timeTracerData:Hex.Generic.TimeTracerData:False:get=True:set=True;propertiesActions:Hex.Session.Data.PropertiesActions:False:get=True:set=True;startInfo:Hex.Session.StartInfo:False:get=True:set=True;restartInfo:Hex.Session.StartInfo:False:get=True:set=True;enableFactionLaws:System.Boolean:False:get=True:set=True;enableMagicGuild:System.Boolean:False:get=True:set=True;enableMagicCustomLearning:System.Boolean:False:get=True:set=True;cantRewriteTurnMode:System.Boolean:False:get=True:set=True;idSidesWithoutTimer:Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E:False:get=True:set=True;idSidesWithoutNotification:Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E:False:get=True:set=True;idSidesWithoutCameraFollowing:Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E:False:get=True:set=True;mapGeneratorChecksum:System.Int32:False:get=True:set=True;customHeroMaxLevel:System.Int32:False:get=True:set=True;startingNewDay:System.Boolean:False:get=True:set=True;alliances:Hex.Session.Data.DataAlliances:False:get=True:set=True\n",
+      "RequiredMethods": [
+        "Hex.Session.StartInfo Hex.Session.Data.Data::get_startInfo()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.Data.DataItem",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\nid:System.Int32:False:get=True:set=True;level:System.Int32:False:get=True:set=True;configSid:System.String:False:get=True:set=True;slotId:System.Int32:False:get=True:set=True;cpuo:System.Boolean:False:get=True:set=True;cpup:Hex.Configs.ItemConfig:False:get=True:set=True;cwsh:Hex.Configs.ItemConfig:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "System.Int32 Hex.Session.Data.DataItem::get_id()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.Data.DataItemsContainer",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\nsid:System.String:False:get=True:set=True;containerType:Hex.Session.Data.EItemsContainerType:False:get=True:set=True;itemSlots:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray\u00601\u003CHex.Session.Data.SlotInfo\u003E:False:get=True:set=True;lockSlots:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray\u00601\u003CHex.Session.Data.SlotInfo\u003E:False:get=True:set=True;cpur:Hex.Configs.ContainerConfig:False:get=True:set=True;cpus:System.Boolean:False:get=True:set=True;itemsByType:Il2CppSystem.Collections.Generic.Dictionary\u00602\u003Ccol/EType,Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E\u003E:False:get=True:set=True;locksByType:Il2CppSystem.Collections.Generic.Dictionary\u00602\u003Ccol/EType,Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E\u003E:False:get=True:set=True;cwsk:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray\u00601\u003CHex.Session.Data.SlotInfo\u003E:False:get=True:set=False;cwsl:System.String:False:get=True:set=False;cwsm:Hex.Session.Data.EItemsContainerType:False:get=True:set=False;cwsn:Hex.Configs.ContainerConfig:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "Hex.Session.Data.EItemsContainerType Hex.Session.Data.DataItemsContainer::get_containerType()|static=False|generic=0",
+        "Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray\u00601\u003CHex.Session.Data.SlotInfo\u003E Hex.Session.Data.DataItemsContainer::get_itemSlots()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.Data.EItemsContainerType",
+      "Shape": "System.Enum\nenum=True\nvalue=True\n\n\nNone=0;Character=1;Inventory=2",
+      "RequiredMethods": []
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.Data.Hero",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\nid:System.Int32:False:get=True:set=True;sideId:System.Int32:False:get=True:set=True;node:System.Int32:False:get=True:set=True;rotationAngle:System.Single:False:get=True:set=True;inBattle_:System.Boolean:False:get=True:set=True;status:Hex.Session.Data.EHeroStatus:False:get=True:set=True;configSid:System.String:False:get=True:set=True;mountSid:System.String:False:get=True:set=True;skillsRollVariant:System.String:False:get=True:set=True;unitsNativeBiome:System.String:False:get=True:set=True;worldMovePoints:System.Int32:False:get=True:set=True;currentLevel:System.Int32:False:get=True:set=True;currentExp:System.Int32:False:get=True:set=True;mana:System.Int32:False:get=True:set=True;dayDeleteHero:System.Int32:False:get=True:set=True;dataEnergies:Il2CppSystem.Collections.Generic.List\u00601\u003CHex.Session.Data.DataEnergy\u003E:False:get=True:set=True;party:Hex.Session.Data.DataParty:False:get=True:set=True;slots:Hex.Session.Data.DataItemsContainer:False:get=True:set=True;inventory:Hex.Session.Data.DataItemsContainer:False:get=True:set=True;statsByLevel:Hex.Session.Data.HeroStat:False:get=True:set=True;additionalStats:Hex.Session.Data.HeroStat:False:get=True:set=True;skills:Hex.Session.Data.HeroSkills:False:get=True:set=True;buffs:Hex.Session.Data.Buffs:False:get=True:set=True;magics:Hex.Session.Data.HeroMagics:False:get=True:set=True;aiData:Hex.Session.Data.HeroAiData:False:get=True:set=True;levelUpPool:Hex.Session.Data.DataLevelUpPool:False:get=True:set=True;specialization:Hex.Session.Data.HeroSpecialization:False:get=True:set=True;subClasses:Hex.Session.Data.HeroSubClasses:False:get=True:set=True;pickedBonuses:Hex.Session.Data.PickedBonuses:False:get=True:set=True;mapMagics:Hex.Session.Data.MapMagics:False:get=True:set=True;tacticsUnitsPlacement:Hex.Session.Data.DataTacticsUnitsPlacement:False:get=True:set=True;favoriteSpells:Hex.Session.Data.HeroFavoriteSpells:False:get=True:set=True;disableAiHero:System.Boolean:False:get=True:set=True;disableAiResurect:System.Boolean:False:get=True:set=True;dateOfDeath:System.Int32:False:get=True:set=True;cpuz:Hex.Configs.HeroConfig:False:get=True:set=True;cwsy:System.Boolean:False:get=True:set=True;cwsz:Hex.Configs.HeroConfig:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "System.Boolean Hex.Session.Data.Hero::get_inBattle_()|static=False|generic=0",
+        "System.Int32 Hex.Session.Data.Hero::get_id()|static=False|generic=0",
+        "System.Int32 Hex.Session.Data.Hero::get_sideId()|static=False|generic=0",
+        "System.String Hex.Session.Data.Hero::get_configSid()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.Data.SlotInfo",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\ntype:col/EType:False:get=True:set=True;maxCount:System.Int32:False:get=True:set=True;isInfinite:System.Boolean:False:get=True:set=True;items:Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E:False:get=True:set=True;cwtt:col/EType:False:get=True:set=False;cwtu:System.Int32:False:get=True:set=False;cwtv:System.Boolean:False:get=True:set=False;cwtw:System.Int32:False:get=True:set=False;cwtx:Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "System.Boolean Hex.Session.Data.SlotInfo::get_isInfinite()|static=False|generic=0",
+        "System.Int32 Hex.Session.Data.SlotInfo::get_maxCount()|static=False|generic=0",
+        "col/EType Hex.Session.Data.SlotInfo::get_type()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.HeroProfile.BhHeroProfileWindow",
+      "Shape": "Hex.UI.BhScreen\nenum=False\nvalue=False\n\nportraitView:Hex.Session.UI.HeroProfile.BhHeroPortraitView:False:get=True:set=True;heroDataView:Hex.Session.UI.HeroProfile.BhHeroDataView:False:get=True:set=True;units:Hex.Session.Hud.BhUnitSlots:False:get=True:set=True;inventoriesView:Hex.Session.UI.HeroProfile.BhInventoriesView:False:get=True:set=True;slotViews:Hex.Session.UI.HeroProfile.BhHeroSlotViews:False:get=True:set=True;bagDrop:Hex.Session.UI.HeroProfile.BhBagDropArea:False:get=True:set=True;cross:Hex.UI.BhGenericButton:False:get=True:set=True;animator:UIAnimator.UiAnimatorPrime:False:get=True:set=True;cssz:Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E:False:get=True:set=True;csta:Il2CppSystem.Action:False:get=True:set=True;cstb:Il2CppSystem.Action:False:get=True:set=True;cstc:zf:False:get=True:set=True;cstd:efn:False:get=True:set=True;cste:zf:False:get=True:set=True;cstf:zf:False:get=True:set=True;cstg:zf:False:get=True:set=True;csth:System.Boolean:False:get=True:set=True;csti:System.Boolean:False:get=True:set=True;cstj:System.Boolean:False:get=True:set=True;cstk:System.Boolean:False:get=True:set=True;_cstl_k__BackingField:Hex.Session.Logic.Hero:False:get=True:set=True;cstl:Hex.Session.Logic.Hero:False:get=True:set=True\n",
+      "RequiredMethods": [
+        "Hex.Session.UI.HeroProfile.BhHeroSlotViews Hex.Session.HeroProfile.BhHeroProfileWindow::get_slotViews()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.Logic.Hero",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\n_cjqu_k__BackingField:Hex.Session.Data.Hero:False:get=True:set=True;_cjqv_k__BackingField:edb:False:get=True:set=True;_cjqw_k__BackingField:ecn:False:get=True:set=True;_cjqx_k__BackingField:eaw:False:get=True:set=True;_cjqy_k__BackingField:dwo:False:get=True:set=True;_cjqz_k__BackingField:dyd:False:get=True:set=True;_cjra_k__BackingField:eca:False:get=True:set=True;_cjrb_k__BackingField:ebv:False:get=True:set=True;_cjrc_k__BackingField:ebv:False:get=True:set=True;_cjrd_k__BackingField:ebe:False:get=True:set=True;_cjre_k__BackingField:ebm:False:get=True:set=True;_cjrf_k__BackingField:eaj:False:get=True:set=True;_cjrg_k__BackingField:eao:False:get=True:set=True;_cjrh_k__BackingField:eaq:False:get=True:set=True;_cjri_k__BackingField:dzw:False:get=True:set=True;_cjrj_k__BackingField:eag:False:get=True:set=True;_cjrk_k__BackingField:eai:False:get=True:set=True;_cjrl_k__BackingField:dyh:False:get=True:set=True;cjrm:Hex.Session.Data.HeroStat:False:get=True:set=True;cjrn:Hex.Session.Data.HeroStat:False:get=True:set=True;_cjro_k__BackingField:eak:False:get=True:set=True;cjrp:ech:False:get=True:set=True;cwfv:System.Int32:False:get=True:set=False;cjqu:Hex.Session.Data.Hero:False:get=True:set=True;cjqv:edb:False:get=True:set=True;cjqw:ecn:False:get=True:set=True;cjqx:eaw:False:get=True:set=True;cjqy:dwo:False:get=True:set=True;cjqz:dyd:False:get=True:set=True;cjra:eca:False:get=True:set=True;cjrb:ebv:False:get=True:set=True;cjrc:ebv:False:get=True:set=True;cjrd:ebe:False:get=True:set=True;cjre:ebm:False:get=True:set=True;cjrf:eaj:False:get=True:set=True;cjrg:eao:False:get=True:set=True;cjrh:eaq:False:get=True:set=True;cjri:dzw:False:get=True:set=True;cjrj:eag:False:get=True:set=True;cjrk:eai:False:get=True:set=True;cjrl:dyh:False:get=True:set=True;cjro:eak:False:get=True:set=True\n",
+      "RequiredMethods": [
+        "Hex.Session.Data.Hero Hex.Session.Logic.Hero::bblf()|static=False|generic=0",
+        "ebv Hex.Session.Logic.Hero::bblt()|static=False|generic=0",
+        "ebv Hex.Session.Logic.Hero::bblv()|static=False|generic=0",
+        "ech Hex.Session.Logic.Hero::get_cjrp()|static=False|generic=0",
+        "edb Hex.Session.Logic.Hero::bblh()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.Logic.Item",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\n_data_k__BackingField:Hex.Session.Data.DataItem:False:get=True:set=True;_cjwh_k__BackingField:Il2CppSystem.Collections.Generic.List\u00601\u003Cdvz\u003E:False:get=True:set=True;sid:System.String:False:get=True:set=False;cwib:System.Int32:False:get=True:set=False;level:System.Int32:False:get=True:set=False;config:Hex.Configs.ItemConfig:False:get=True:set=False;data:Hex.Session.Data.DataItem:False:get=True:set=True;cjwh:Il2CppSystem.Collections.Generic.List\u00601\u003Cdvz\u003E:False:get=True:set=True;cwic:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray\u00601\u003Cdvz\u003E:False:get=True:set=False;cost:System.Int32:False:get=True:set=False;cwid:System.Boolean:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "Hex.Session.Data.DataItem Hex.Session.Logic.Item::get_data()|static=False|generic=0",
+        "System.Int32 Hex.Session.Logic.Item::get_level()|static=False|generic=0",
+        "System.String Hex.Session.Logic.Item::get_sid()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.StartInfo",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\nplay:Hex.EPlay:False:get=True:set=True;load:Hex.Session.StartInfo/ELoad:False:get=True:set=True;fileHashSum:System.String:False:get=True:set=True;isQuickGame:System.Boolean:False:get=True:set=True;loadFromFileData:System.Boolean:False:get=True:set=True;fileData:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppStructArray\u00601\u003CSystem.Byte\u003E:False:get=True:set=True;mySides:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppStructArray\u00601\u003CSystem.Int32\u003E:False:get=True:set=True;sides:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray\u00601\u003CHex.Session.StartSide\u003E:False:get=True:set=True;pickGameBannedHeroes:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppStringArray:False:get=True:set=True;sidesWithoutTimer:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppStructArray\u00601\u003CSystem.Int32\u003E:False:get=True:set=True;restartUsageCount:System.Int32:False:get=True:set=True;settings:Hex.SharedLibrary.Models.Lobby.GameStartInfo:False:get=True:set=True;campaignInfo:Hex.Session.CampaignInfo:False:get=True:set=True;alliances:Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppReferenceArray\u00601\u003CHex.Session.StartAlliance\u003E:False:get=True:set=True;rmgSchemaSettings:Hex.MapGenerator.RmgSchemaSettings:False:get=True:set=True;showLastDayMode:System.Boolean:False:get=True:set=True\n",
+      "RequiredMethods": [
+        "Hex.EPlay Hex.Session.StartInfo::get_play()|static=False|generic=0",
+        "Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppStructArray\u00601\u003CSystem.Int32\u003E Hex.Session.StartInfo::get_mySides()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.UI.HeroProfile.BhHeroSlotView",
+      "Shape": "cqd\nenum=False\nvalue=False\n\ndefaultPosition:UnityEngine.Vector3:False:get=True:set=True;itemView:Hex.Session.UI.HeroProfile.BhInventoryItemView:False:get=True:set=True;area:Il2CppSystem.Collections.Generic.List\u00601\u003CHex.Session.UI.HeroProfile.BhBagDropArea\u003E:False:get=True:set=True;uiAnim:UIAnimator.UiAnimatorPrime:False:get=True:set=True;gridView:Hex.Session.UI.HeroProfile.BhInventoryGridView:False:get=True:set=True;type:col/EType:False:get=True:set=True;placeholder:UnityEngine.GameObject:False:get=True:set=True;setFrame:UnityEngine.GameObject:False:get=True:set=True;pic:UnityEngine.UI.Image:False:get=True:set=True;animatorIn:UIAnimator.UiAnimatorPrime:False:get=True:set=True;animatorSetItem:UIAnimator.UiAnimatorPrime:False:get=True:set=True;clmy:Hex.Session.Logic.Hero:False:get=True:set=True;clmz:System.Boolean:False:get=True:set=True;clna:System.Int32:False:get=True:set=True;cwlv:System.Int32:False:get=True:set=False;cwlw:col/EType:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "col/EType Hex.Session.UI.HeroProfile.BhHeroSlotView::get_type()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.UI.HeroProfile.BhHeroSlotViews",
+      "Shape": "UnityEngine.MonoBehaviour\nenum=False\nvalue=False\n\nviews:Il2CppSystem.Collections.Generic.List\u00601\u003CHex.Session.UI.HeroProfile.BhHeroSlotView\u003E:False:get=True:set=True;dataView:Hex.Session.UI.HeroProfile.BhHeroDataView:False:get=True:set=True;slotsByType:Il2CppSystem.Collections.Generic.Dictionary\u00602\u003Ccol/EType,Il2CppSystem.Collections.Generic.List\u00601\u003CHex.Session.UI.HeroProfile.BhHeroSlotView\u003E\u003E:False:get=True:set=True;clnb:Hex.Session.Logic.Hero:False:get=True:set=True;clnc:Il2CppSystem.Collections.Generic.List\u00601\u003CHex.Session.Logic.Item\u003E:False:get=True:set=True;clnd:System.Boolean:False:get=True:set=True;clne:System.Boolean:False:get=True:set=True\n",
+      "RequiredMethods": [
+        "Hex.Session.Logic.Hero Hex.Session.UI.HeroProfile.BhHeroSlotViews::get_clnb()|static=False|generic=0",
+        "Il2CppSystem.Collections.Generic.List\u00601\u003CHex.Session.UI.HeroProfile.BhHeroSlotView\u003E Hex.Session.UI.HeroProfile.BhHeroSlotViews::get_views()|static=False|generic=0",
+        "System.Boolean Hex.Session.UI.HeroProfile.BhHeroSlotViews::get_clnd()|static=False|generic=0",
+        "System.Boolean Hex.Session.UI.HeroProfile.BhHeroSlotViews::get_clne()|static=False|generic=0",
+        "System.Void Hex.Session.UI.HeroProfile.BhHeroSlotViews::Init(Hex.Session.Logic.Hero,System.Boolean,System.Boolean)|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.Session.UI.HeroProfile.BhInventoryFilterToggle",
+      "Shape": "UnityEngine.MonoBehaviour\nenum=False\nvalue=False\n\ntype:col/EType:False:get=True:set=True;inventoriesView:Hex.Session.UI.HeroProfile.BhInventoriesView:False:get=True:set=True;toggle:UnityEngine.UI.Toggle:False:get=True:set=True;colorNoSelectNoClick:UnityEngine.Color:False:get=True:set=True;colorSelectNoClick:UnityEngine.Color:False:get=True:set=True;colorNoSelectClick:UnityEngine.Color:False:get=True:set=True;colorSelectClick:UnityEngine.Color:False:get=True:set=True;imageNoClick:UnityEngine.UI.Image:False:get=True:set=True;imageClick:UnityEngine.UI.Image:False:get=True:set=True;sid:System.String:False:get=True:set=True;eSnapDirection:Hex.UI.Tooltips.ESnapDirection:False:get=True:set=True;rect:UnityEngine.RectTransform:False:get=True:set=True;cloe:System.Boolean:False:get=True:set=True;cwlx:UnityEngine.UI.Toggle:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "UnityEngine.UI.Image Hex.Session.UI.HeroProfile.BhInventoryFilterToggle::get_imageClick()|static=False|generic=0",
+        "UnityEngine.UI.Image Hex.Session.UI.HeroProfile.BhInventoryFilterToggle::get_imageNoClick()|static=False|generic=0",
+        "col/EType Hex.Session.UI.HeroProfile.BhInventoryFilterToggle::get_type()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "Hex.UI.BhGenericButton",
+      "Shape": "UnityEngine.MonoBehaviour\nenum=False\nvalue=False\n\nlabel:TMPro.TextMeshProUGUI:False:get=True:set=True;onHover:UIAnimator.UiAnimatorPrime:False:get=True:set=True;itemGray:UnityEngine.GameObject:False:get=True:set=True;itemActive:UnityEngine.GameObject:False:get=True:set=True;itemHighlite:UnityEngine.GameObject:False:get=True:set=True;font:Hex.UI.BhFont:False:get=True:set=True;color:Hex.UI.EButtonColors:False:get=True:set=True;buttonType:Hex.UI.EButtonType:False:get=True:set=True;hoverAnimReady:System.Boolean:False:get=True:set=True;clickable:System.Boolean:False:get=True:set=True;clickables:Il2CppSystem.Collections.Generic.List\u00601\u003CUnityEngine.UI.Image\u003E:False:get=True:set=True;UnityClickEvent:UnityEngine.Events.UnityEvent:False:get=True:set=True;UnityEnterEvent:UnityEngine.Events.UnityEvent:False:get=True:set=True;UnityExitEvent:UnityEngine.Events.UnityEvent:False:get=True:set=True;cene:Il2CppSystem.Action:False:get=True:set=True;cenf:Il2CppSystem.Action:False:get=True:set=True;ceng:Il2CppSystem.Action:False:get=True:set=True;cenh:Il2CppSystem.Action:False:get=True:set=True;ceni:UnityEngine.RectTransform:False:get=True:set=True;cenj:System.Boolean:False:get=True:set=True;cenk:System.Boolean:False:get=True:set=True;cenl:System.String:False:get=True:set=True;cenm:System.Boolean:False:get=True:set=True;cvsv:System.Boolean:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "TMPro.TextMeshProUGUI Hex.UI.BhGenericButton::get_label()|static=False|generic=0",
+        "UnityEngine.GameObject Hex.UI.BhGenericButton::get_itemActive()|static=False|generic=0",
+        "UnityEngine.GameObject Hex.UI.BhGenericButton::get_itemHighlite()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "col",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\ncdzl:Il2CppSystem.Collections.Generic.Dictionary\u00602\u003CSystem.String,col/EType\u003E:True:get=True:set=True;cdzm:Il2CppSystem.Collections.Generic.Dictionary\u00602\u003Ccol/EType,System.String\u003E:True:get=True:set=True\n",
+      "RequiredMethods": []
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "col/EType",
+      "Shape": "System.Enum\nenum=True\nvalue=True\n\n\nINVALID=-1;ANY=0;LEFT_HAND=1;RIGHT_HAND=2;ARMOR=3;HEAD=4;BOOTS=5;BELT=6;BACK=7;RING=8;ITEM_SLOT=9;UNIQUE_SLOT=10;NUM=11",
+      "RequiredMethods": []
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "ebv",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\n_cjvw_k__BackingField:System.Int32:False:get=True:set=True;_cjvx_k__BackingField:Hex.Session.Data.DataItemsContainer:False:get=True:set=True;_cjvy_k__BackingField:Hex.Session.Logic.OwnerID:False:get=True:set=True;_cjvz_k__BackingField:ebr:False:get=True:set=True;cjwa:ebo:False:get=True:set=True;cjwb:ebp:False:get=True:set=True;cjwc:System.Boolean:False:get=True:set=True;cjvw:System.Int32:False:get=True:set=True;cjvx:Hex.Session.Data.DataItemsContainer:False:get=True:set=True;cjvy:Hex.Session.Logic.OwnerID:False:get=True:set=True;cwhu:ebo:False:get=True:set=False;cjvz:ebr:False:get=True:set=True;cwhv:Il2CppSystem.Collections.Generic.Dictionary\u00602\u003Ccol/EType,Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E\u003E:False:get=True:set=False;cwhw:Il2CppSystem.Collections.Generic.Dictionary\u00602\u003Ccol/EType,Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E\u003E:False:get=True:set=False;cwhx:Il2CppSystem.Collections.Generic.List\u00601\u003CHex.Session.Logic.Item\u003E:False:get=True:set=False;cwhy:System.Boolean:False:get=True:set=False;cwhz:ebp:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "Hex.Session.Data.DataItemsContainer ebv::bbxy()|static=False|generic=0",
+        "Hex.Session.Logic.Item ebv::bbyy(col/EType,System.Int32)|static=False|generic=0",
+        "Il2CppSystem.Collections.Generic.Dictionary\u00602\u003Ccol/EType,Il2CppSystem.Collections.Generic.List\u00601\u003CSystem.Int32\u003E\u003E ebv::bbyf()|static=False|generic=0",
+        "System.Boolean ebv::get_cjwc()|static=False|generic=0",
+        "System.Int32 ebv::bbxw()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "ech",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\n_cjwt_k__BackingField:ech:True:get=True:set=True;_cjwu_k__BackingField:ect:False:get=True:set=True;_cjwv_k__BackingField:eaa:False:get=True:set=True;_cjww_k__BackingField:Hex.Session.Data.Data:False:get=True:set=True;_cjwx_k__BackingField:dwn:False:get=True:set=True;_cjwy_k__BackingField:Hex.SerializableRandom:False:get=True:set=True;_cjwz_k__BackingField:Hex.Session.Logic.Events:False:get=True:set=True;_cjxa_k__BackingField:Hex.Session.Logic.Alliances:False:get=True:set=True;_cjxb_k__BackingField:edg:False:get=True:set=True;_cjxc_k__BackingField:eck:False:get=True:set=True;_cjxd_k__BackingField:eby:False:get=True:set=True;_cjxe_k__BackingField:ebx:False:get=True:set=True;_cjxf_k__BackingField:eah:False:get=True:set=True;_cjxg_k__BackingField:edx:False:get=True:set=True;_cjxh_k__BackingField:ecj:False:get=True:set=True;_cjxi_k__BackingField:pq:False:get=True:set=True;_cjxj_k__BackingField:dzu:False:get=True:set=True;_cjxk_k__BackingField:edv:False:get=True:set=True;cjwt:ech:True:get=True:set=True;cjwu:ect:False:get=True:set=True;cjwv:eaa:False:get=True:set=True;cjww:Hex.Session.Data.Data:False:get=True:set=True;cjwx:dwn:False:get=True:set=True;cjwy:Hex.SerializableRandom:False:get=True:set=True;cjwz:Hex.Session.Logic.Events:False:get=True:set=True;cjxa:Hex.Session.Logic.Alliances:False:get=True:set=True;cjxb:edg:False:get=True:set=True;cjxc:eck:False:get=True:set=True;cjxd:eby:False:get=True:set=True;cjxe:ebx:False:get=True:set=True;cjxf:eah:False:get=True:set=True;cjxg:edx:False:get=True:set=True;cjxh:ecj:False:get=True:set=True;cjxi:pq:False:get=True:set=True;cjxj:dzu:False:get=True:set=True;cjxk:edv:False:get=True:set=True\n",
+      "RequiredMethods": [
+        "Hex.Session.Data.Data ech::bcbn()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "ecy",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\ncjyx:edf:False:get=True:set=True;cwim:System.Int32:False:get=True:set=False\n",
+      "RequiredMethods": [
+        "System.Int32 ecy::bcir()|static=False|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "edb",
+      "Shape": "ecy\nenum=False\nvalue=False\n\n_cjzf_k__BackingField:Hex.Session.Data.Side:False:get=True:set=True;_cjzg_k__BackingField:Hex.Session.Logic.Alliance:False:get=True:set=True;_cjzh_k__BackingField:edf:False:get=True:set=True;_cjzi_k__BackingField:eda:False:get=True:set=True;_cjzj_k__BackingField:dyi:False:get=True:set=True;_cjzk_k__BackingField:dzm:False:get=True:set=True;_cjzl_k__BackingField:dwf:False:get=True:set=True;_cjzm_k__BackingField:Hex.Session.Logic.FractionLaws:False:get=True:set=True;_cjzn_k__BackingField:ede:False:get=True:set=True;_cjzo_k__BackingField:edc:False:get=True:set=True;_cjzp_k__BackingField:ecx:False:get=True:set=True;cjzq:Hex.Session.Data.SideStat:False:get=True:set=True;_cjzr_k__BackingField:dzy:False:get=True:set=True;cjzs:edi:False:get=True:set=True;_cjzt_k__BackingField:Il2CppSystem.Collections.Generic.List\u00601\u003CHex.Session.Logic.Hero\u003E:False:get=True:set=True;_cjzu_k__BackingField:ecn:False:get=True:set=True;_cjzv_k__BackingField:ebv:False:get=True:set=True;cjzw:UnityEngine.Color:False:get=True:set=True;cjzx:ech:False:get=True:set=True;cjzf:Hex.Session.Data.Side:False:get=True:set=True;cjzg:Hex.Session.Logic.Alliance:False:get=True:set=True;cjyx:edf:False:get=True:set=True;cjzi:eda:False:get=True:set=True;cjzj:dyi:False:get=True:set=True;cjzk:dzm:False:get=True:set=True;cjzl:dwf:False:get=True:set=True;cjzm:Hex.Session.Logic.FractionLaws:False:get=True:set=True;cjzn:ede:False:get=True:set=True;cjzo:edc:False:get=True:set=True;cjzp:ecx:False:get=True:set=True;cjzr:dzy:False:get=True:set=True;cjzt:Il2CppSystem.Collections.Generic.List\u00601\u003CHex.Session.Logic.Hero\u003E:False:get=True:set=True;cjzu:ecn:False:get=True:set=True;cjzv:ebv:False:get=True:set=True;cwim:System.Int32:False:get=True:set=False;cwin:System.Boolean:False:get=True:set=False;cwio:UnityEngine.Color:False:get=True:set=False\n",
+      "RequiredMethods": []
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "eft",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\n\n",
+      "RequiredMethods": [
+        "System.Boolean eft::bded(System.Int32)|static=True|generic=0"
+      ]
+    },
+    {
+      "Assembly": "Hex",
+      "Name": "ehe",
+      "Shape": "Il2CppSystem.Object\nenum=False\nvalue=False\n\n\n",
+      "RequiredMethods": [
+        "System.Void ehe::beeg(System.Int32,System.Int32,col/EType,System.Int32,System.Int32,col/EType,System.Int32)|static=True|generic=0"
+      ]
+    },
+    {
+      "Assembly": "UnityEngine.UIModule",
+      "Name": "UnityEngine.Canvas",
+      "Shape": "UnityEngine.Behaviour\nenum=False\nvalue=False\n\npreWillRenderCanvases:UnityEngine.Canvas/WillRenderCanvases:True:get=True:set=True;willRenderCanvases:UnityEngine.Canvas/WillRenderCanvases:True:get=True:set=True;_externBeginRenderOverlays_k__BackingField:Il2CppSystem.Action\u00601\u003CSystem.Int32\u003E:True:get=True:set=True;_externRenderOverlaysBefore_k__BackingField:Il2CppSystem.Action\u00602\u003CSystem.Int32,System.Int32\u003E:True:get=True:set=True;_externEndRenderOverlays_k__BackingField:Il2CppSystem.Action\u00601\u003CSystem.Int32\u003E:True:get=True:set=True;renderMode:UnityEngine.RenderMode:False:get=True:set=True;isRootCanvas:System.Boolean:False:get=True:set=False;pixelRect:UnityEngine.Rect:False:get=True:set=False;scaleFactor:System.Single:False:get=True:set=True;referencePixelsPerUnit:System.Single:False:get=True:set=True;pixelPerfect:System.Boolean:False:get=True:set=True;planeDistance:System.Single:False:get=True:set=True;renderOrder:System.Int32:False:get=True:set=False;overrideSorting:System.Boolean:False:get=True:set=True;sortingOrder:System.Int32:False:get=True:set=True;targetDisplay:System.Int32:False:get=True:set=True;sortingLayerID:System.Int32:False:get=True:set=True;additionalShaderChannels:UnityEngine.AdditionalCanvasShaderChannels:False:get=True:set=True;sortingLayerName:System.String:False:get=True:set=True;rootCanvas:UnityEngine.Canvas:False:get=True:set=False;renderingDisplaySize:UnityEngine.Vector2:False:get=True:set=False;externBeginRenderOverlays:Il2CppSystem.Action\u00601\u003CSystem.Int32\u003E:True:get=True:set=True;externRenderOverlaysBefore:Il2CppSystem.Action\u00602\u003CSystem.Int32,System.Int32\u003E:True:get=True:set=True;externEndRenderOverlays:Il2CppSystem.Action\u00601\u003CSystem.Int32\u003E:True:get=True:set=True;worldCamera:UnityEngine.Camera:False:get=True:set=True;overridePixelPerfect:System.Boolean:False:get=True:set=True;vertexColorAlwaysGammaSpace:System.Boolean:False:get=True:set=True;cachedSortingLayerValue:System.Int32:False:get=True:set=False;updateRectTransformForStandalone:UnityEngine.StandaloneRenderResize:False:get=True:set=True;normalizedSortingGridSize:System.Single:False:get=True:set=True;sortingGridNormalizedSize:System.Int32:False:get=True:set=True\n",
+      "RequiredMethods": [
+        "System.Void UnityEngine.Canvas::add_preWillRenderCanvases(UnityEngine.Canvas/WillRenderCanvases)|static=True|generic=0"
+      ]
+    }
+  ],
+  "BaselineInterop": {
+    "Hex.dll": "a7f21046fef42c5f1d2fec370aef4f71b7da1e9142d4c8a20487458d33aba60e",
+    "Hex.Shared.dll": "65c58f92120503a3152922311585abe2c68f8988a8d452838a0c11179e0bfb8a",
+    "Il2Cppmscorlib.dll": "86f65feeec175d28fc67d3c6bf797f92cc2121864b84b0bb04f0dad467b88749",
+    "UnityEngine.CoreModule.dll": "195d5cbfd8a4d0471280c47bb131ec5018801ea20bb9197fc1663845c847bd1a",
+    "UnityEngine.UI.dll": "ab3def116b69cd3c0e2296b8dc9d655037c7e5cca7abaf8e7cbd45492967dd00",
+    "UnityEngine.UIModule.dll": "aa9452b80b1e7c0e4dab5f22fbe77a879e8f5af1228380925e810aeba125b0a0",
+    "Unity.TextMeshPro.dll": "6a831e0a36b018d59227607308b8673e0b46f7977324c27322fefe16eb1de587"
+  },
+  "BaselineConfigSha256": "c1bc740832988226e4e7fa904c5f2033f6ef87bf01f0f9b40d4386af15486379"
+}
